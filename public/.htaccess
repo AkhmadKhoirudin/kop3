@@ -1,0 +1,4 @@
+# Simple .htaccess for testing
+Options -Indexes
+RewriteEngine On
+AddDefaultCharset UTF-8

@@ -1,0 +1,38 @@
+# Environment files
+.env
+.env.local
+
+# Database files
+*.sql
+*.db
+
+# Logs
+logs/
+*.log
+
+# Vendor dependencies
+vendor/
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache
+cache/
+*.cache
+
+# Session files
+sessions/
